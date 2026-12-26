@@ -1,6 +1,6 @@
 # kennethjallen.github.io
 
-My personal website https://www.kennethallenmath.com/, featuring my projects and papers.
+My personal website https://kjallen.com/, featuring my projects and papers.
 
 Built with [Astro](https://astro.build/).
 
